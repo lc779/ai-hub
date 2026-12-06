@@ -4,7 +4,7 @@
     "https://ghproxy.cc/",
     "https://ghproxy.net/"
   ],
-  "expires_at": 1812128356,
+  "expires_at": 1812129704,
   "github_prefixes": [
     {
       "note": "",
@@ -23,7 +23,7 @@
       "url": "https://aihub-admin.pages.dev/gh?u="
     }
   ],
-  "issued_at": 1796576356,
+  "issued_at": 1796577704,
   "next_keys": [
     "k2-20261016:bcoia7OpTN3MYkz3GQrL3HygUARYBry2cQT+1jBEAoo=",
     "k4-20261022:lGGMrAlb4VtPswPkOMisPYY05vMq3Ik2G12rCoVYEoU="
@@ -57,18 +57,18 @@
     }
   ],
   "schema": 1,
-  "serial": 128,
+  "serial": 129,
   "app_update": {
     "repo": "lc779/ai-hub",
-    "release_page": "https://github.com/lc779/ai-hub/releases/tag/v2.4.56",
-    "version": "2.4.56",
-    "name": "AI.Hub_2.4.56_x64-setup.exe",
-    "url": "https://github.com/lc779/ai-hub/releases/tag/v2.4.56",
-    "asset_url": "https://github.com/lc779/ai-hub/releases/download/v2.4.56/AI.Hub_2.4.56_x64-setup.exe",
-    "sha256": "9742b0b14c857fef371388e6c5276129c2e1f0e0aae5b38bb297b18f5788bddf",
-    "size": 7526548,
+    "release_page": "https://github.com/lc779/ai-hub/releases/tag/v2.4.57",
+    "version": "2.4.57",
+    "name": "AI.Hub_2.4.57_x64-setup.exe",
+    "url": "https://github.com/lc779/ai-hub/releases/tag/v2.4.57",
+    "asset_url": "https://github.com/lc779/ai-hub/releases/download/v2.4.57/AI.Hub_2.4.57_x64-setup.exe",
+    "sha256": "f3f042a9100b9fa5be0d569a6b3f997faeed74e24be5b740af5cfdf008b4d912",
+    "size": 7528212,
     "forced": false,
-    "release_id": "2.4.56",
+    "release_id": "2.4.57",
     "channel": "stable",
     "state": "active",
     "rollout": 100,
