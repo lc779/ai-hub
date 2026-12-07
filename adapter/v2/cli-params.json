@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "serial": 4,
-  "issued_at": 1794980000,
+  "serial": 5,
+  "issued_at": 1796617500,
   "min_app_version": "2.1.0",
   "next_keys": [
     "k2-20261016:bcoia7OpTN3MYkz3GQrL3HygUARYBry2cQT+1jBEAoo="
@@ -15,7 +15,7 @@
         "2.3.x",
         "2.4.x"
       ],
-      "issued_at": 1794552761,
+      "issued_at": 1796617500,
       "params": [
         {
           "always_env": [],
@@ -622,7 +622,11 @@
           "asset_globs": null,
           "update_check_env": null,
           "mcp_style": null,
-          "github_repo": "deepseek-ai/deepseek-harness"
+          "github_repo": "deepseek-ai/deepseek-harness",
+          "bad_versions": [
+            "0.2.3-alpha.4"
+          ],
+          "bad_versions_why": "与 dsh-better-sidebar 等插件不兼容（dsh-session 子路径导出变更）"
         }
       ]
     }
