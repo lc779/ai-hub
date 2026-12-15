@@ -624,9 +624,11 @@
           "mcp_style": null,
           "github_repo": "deepseek-ai/deepseek-harness",
           "bad_versions": [
-            "0.2.3-alpha.4"
+            "0.2.3-alpha.4",
+            "0.3.0-rc.1",
+            "0.3.0-rc.2"
           ],
-          "bad_versions_why": "与 dsh-better-sidebar 等插件不兼容（dsh-session 子路径导出变更）"
+          "bad_versions_why": "0.3.0-rc.x 与已装插件（dshmarket/dsh-agent-skills/dsh-client-auto-continue/dsh-better-sidebar）不兼容，启动无 Web 界面；0.2.3-alpha.4 为 dsh-session 子路径导出变更"
         }
       ]
     }
